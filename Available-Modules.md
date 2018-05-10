@@ -1,0 +1,45 @@
+Omnibus provides the following modules listed below. While note very module is completed, and those that are complete need a little bit more work, here is the list of what's available or planned for the very near future:
+* blockchain
+* clearbit
+* censys
+* csirtg
+* cymon
+* dnsbrute
+* dnsresolve
+* geoip
+* fullcontact
+* gist
+* gitlab
+* github
+* hackedemails
+* he
+* hibp
+* hunter
+* ipinfo
+* ipvoid
+* isc
+* keybase
+* machine
+* nmap
+* passivetotal
+* pastebin
+* phishtank
+* projecthp
+* pgp
+* reddit
+* rss
+* shodan
+* ssl
+* securitynews
+* threatcrowd
+* threatexpert
+* totalhash
+* twitter
+* urlvoid
+* usersearch
+* virustotal
+* web
+* whois
+
+## Machines
+Machines are available to run every possibly module available to a certain artifact type against that artifact. This is an easy way to get all the information possible about an artifact as quickly as possible, and also creating any children the parent artifact might uncover during discovery.
