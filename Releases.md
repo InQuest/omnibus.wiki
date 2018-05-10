@@ -1,12 +1,12 @@
 # Status
-Pre-alpha
+![Release](https://img.shields.io/badge/Release-Alpha-blue.svg)
 
 ## Release Stages
 Omnibus uses the following standard release cycle:
 * Pre-alpha
 * Alpha
 * Beta (Open)
-* Release Candidate (delta)
+* Release Candidate (Delta)
 * Final Release
 
 ## Continuous Deployment
