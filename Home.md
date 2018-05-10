@@ -1,5 +1,5 @@
 # Introduction
-**Stage:** Pre-release
+**Stage:** Pre-alpha
 
 An Omnibus is defined as a volume containing several novels or other items previously published separately and that is exactly what the InQuest Omnibus project intends to be for Open Source Intelligence collection, research, and artifact management.
 
